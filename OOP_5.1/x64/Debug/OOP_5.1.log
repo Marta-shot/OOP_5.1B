@@ -1,0 +1,14 @@
+﻿  OOP_5.1.cpp
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(24,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_5.1.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(38,61): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_5.1.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(39,55): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_5.1.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(42,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'OOP_5.1.cpp')
+  
+  OOP_5.1.vcxproj -> C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\x64\Debug\OOP_5.1.exe

@@ -1,0 +1,20 @@
+﻿  Money.cpp
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(24,29): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../OOP_5.1/Money.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(38,61): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../OOP_5.1/Money.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(39,55): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../OOP_5.1/Money.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.h(42,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../OOP_5.1/Money.cpp')
+  
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.cpp(26,34): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.cpp(72,52): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.cpp(83,46): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.cpp(90,27): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\OOP_5.1\Money.cpp(103,47): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+     Creating library C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\x64\Debug\UnitTest_OOP_5.1B.lib and object C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\x64\Debug\UnitTest_OOP_5.1B.exp
+  UnitTest_OOP_5.1B.vcxproj -> C:\Users\marth\OneDrive\Documents\Григорович\OOP_5.1\x64\Debug\UnitTest_OOP_5.1B.dll
